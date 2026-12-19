@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Gayatri Dhal, B.Tech Computer Science Engineering final-year student at GIET University, Gunupur, and aspiring software developer.">
+  <title>Gayatri Dhal | Aspiring Software Developer</title>
+
+  <!-- Clean, modern typography (falls back gracefully to system fonts if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet (Pure CSS3, no frameworks) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =====================================================================
+       1. NAVIGATION BAR
+       Uses a CSS-only checkbox toggle for the mobile menu (zero JavaScript).
+       ===================================================================== -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <!-- Brand / Logo -->
+      <a href="#home" class="logo" aria-label="Gayatri Dhal Home">
+        Gayatri<span class="logo-dot">.</span>
+      </a>
+
+      <!-- Hidden checkbox controls mobile navigation drawer via CSS -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+
+      <!-- Hamburger menu icon (visible on tablet/mobile) -->
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <!-- Navigation links -->
+      <nav class="navbar" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Replace "#" with the path to your resume PDF (e.g., "Gayatri_Dhal_Resume.pdf") -->
+        <a href="#" class="btn btn-nav" title="Add your resume PDF link here">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Download Resume
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =====================================================================
+         2. HERO SECTION
+         ===================================================================== -->
+    <section id="home" class="hero">
+      <!-- Decorative CSS background shapes -->
+      <div class="hero-bg-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-bg-orb hero-orb-2" aria-hidden="true"></div>
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Left column: Headline, intro, and CTA buttons -->
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Internships &amp; Entry-Level Roles
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Gayatri Dhal</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            B.Tech CSE Final Year Student <span class="subtitle-divider">|</span> Aspiring Software Developer
+          </p>
+
+          <p class="hero-description">
+            Passionate about technology, learning new skills, and building solutions that solve real-world problems.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View My Projects
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+
+          <!-- Quick metadata row -->
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <span>GIET University, Gunupur</span>
+            </div>
+            <div class="hero-meta-item">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Odisha, India</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right column: Profile photo with decorative CSS frame -->
+        <div class="hero-visual">
+          <div class="profile-wrapper">
+            <div class="profile-ring-outer" aria-hidden="true"></div>
+            <div class="profile-ring-inner" aria-hidden="true"></div>
+            <div class="profile-dots" aria-hidden="true"></div>
+
+            <div class="profile-card">
+              <img src="profile.jpg" alt="Gayatri Dhal" class="profile-img">
+            </div>
+
+            <!-- Decorative floating info chips -->
+            <div class="floating-chip chip-top" aria-hidden="true">
+              <span class="chip-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <div>
+                <strong>HTML5 &amp; CSS3</strong>
+                <span>Frontend Focus</span>
+              </div>
+            </div>
+
+            <div class="floating-chip chip-bottom" aria-hidden="true">
+              <span class="chip-icon chip-icon-alt">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </span>
+              <div>
+                <strong>B.Tech CSE</strong>
+                <span>8th Semester</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. ABOUT ME SECTION
+         ===================================================================== -->
+    <section id="about" class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Get To Know Me</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-text-card">
+            <p class="about-lead">
+              I am Gayatri Dhal, a final-year Computer Science Engineering student at GIET University, Gunupur. I am passionate about technology and continuously improving my technical knowledge. Currently, I am strengthening my frontend development skills by learning HTML and CSS. I enjoy exploring new technologies, working on academic projects, and developing practical solutions to real-world problems.
+            </p>
+            <div class="about-highlight-row">
+              <span class="highlight-pill">Final Year Student</span>
+              <span class="highlight-pill">Continuous Learner</span>
+              <span class="highlight-pill">Aspiring Software Developer</span>
+            </div>
+          </div>
+
+          <!-- Three info cards requested -->
+          <div class="about-info-grid">
+            <article class="info-card">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="info-label">Education</span>
+                <h3 class="info-value">B.Tech CSE</h3>
+              </div>
+            </article>
+
+            <article class="info-card">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <span class="info-label">Location</span>
+                <h3 class="info-value">Odisha, India</h3>
+              </div>
+            </article>
+
+            <article class="info-card">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="18" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <div>
+                <span class="info-label">Current Focus</span>
+                <h3 class="info-value">Frontend Development</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. TECHNICAL SKILLS SECTION
+         Kept honest and realistic for a learner continuously building skills.
+         ===================================================================== -->
+    <section id="skills" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">What I'm Learning &amp; Building With</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            Core foundations built through coursework, academic projects, and ongoing hands-on practice.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming Languages -->
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3>Programming Languages</h3>
+            </div>
+
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-level">Foundational</span>
+                </div>
+                <div class="progress-track" aria-label="Python foundational level">
+                  <div class="progress-fill" style="width: 60%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-name">Java</span>
+                  <span class="skill-level">Foundational</span>
+                </div>
+                <div class="progress-track" aria-label="Java foundational level">
+                  <div class="progress-fill" style="width: 50%;"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Web Technologies -->
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <h3>Web Technologies</h3>
+            </div>
+
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-name">HTML5</span>
+                  <span class="skill-level">Actively Practicing</span>
+                </div>
+                <div class="progress-track" aria-label="HTML5 actively practicing level">
+                  <div class="progress-fill" style="width: 65%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-name">CSS3</span>
+                  <span class="skill-level">Learning</span>
+                </div>
+                <div class="progress-track" aria-label="CSS3 learning level">
+                  <div class="progress-fill" style="width: 55%;"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Database -->
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <h3>Database</h3>
+            </div>
+
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-name">MySQL</span>
+                  <span class="skill-level">Foundational</span>
+                </div>
+                <div class="progress-track" aria-label="MySQL foundational level">
+                  <div class="progress-fill" style="width: 55%;"></div>
+                </div>
+              </div>
+            </div>
+
+            <p class="skill-note">
+              Basic understanding of tables, queries, and relational database concepts through academic work.
+            </p>
+          </article>
+
+          <!-- Other Skills -->
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <h3>Other Skills</h3>
+            </div>
+
+            <ul class="soft-skills-list">
+              <li>
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                Problem Solving
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                Communication
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">&#10003;</span>
+                Team Collaboration
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. PROJECTS SECTION
+         ===================================================================== -->
+    <section id="projects" class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Academic Work &amp; Concepts</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">
+            Selected academic projects exploring campus operations, web accessibility, and database-driven management.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-visual project-visual-1" aria-hidden="true">
+              <span class="project-index">01</span>
+              <div class="project-visual-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <span class="project-category">Academic Project</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">EDU MATRIX – AI Campus Operations and Career Readiness Engine</h3>
+              <p class="project-description">
+                An academic project focused on simplifying campus operations through features such as attendance management, study planning, timetable management, and student communication.
+              </p>
+
+              <div class="tag-group">
+                <span class="tag">AI Concept</span>
+                <span class="tag">Campus Operations</span>
+                <span class="tag">Web App</span>
+              </div>
+
+              <!-- Replace "#" with your actual project repository or live URL -->
+              <a href="#" class="btn-link" title="Add project URL here">
+                View Project
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-visual project-visual-2" aria-hidden="true">
+              <span class="project-index">02</span>
+              <div class="project-visual-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                </svg>
+              </div>
+              <span class="project-category">Web Project</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Travel and Tourism Management System</h3>
+              <p class="project-description">
+                A web-based project designed to provide information about tourist destinations and make travel-related information easily accessible.
+              </p>
+
+              <div class="tag-group">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Web Development</span>
+              </div>
+
+              <!-- Replace "#" with your actual project repository or live URL -->
+              <a href="#" class="btn-link" title="Add project URL here">
+                View Project
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-visual project-visual-3" aria-hidden="true">
+              <span class="project-index">03</span>
+              <div class="project-visual-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+              </div>
+              <span class="project-category">Database Concept</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Boutique Management System</h3>
+              <p class="project-description">
+                An academic project concept involving Python and MySQL for managing boutique-related information.
+              </p>
+
+              <div class="tag-group">
+                <span class="tag">Python</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">Database</span>
+              </div>
+
+              <!-- Replace "#" with your actual project repository or live URL -->
+              <a href="#" class="btn-link" title="Add project URL here">
+                View Project
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. EDUCATION SECTION (TIMELINE)
+         ===================================================================== -->
+    <section id="education" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-marker timeline-marker-active" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <span class="timeline-badge">Currently Pursuing – Final Year</span>
+              <h3 class="timeline-title">B.Tech – Computer Science and Engineering</h3>
+              <p class="timeline-school">GIET University, Gunupur, Odisha</p>
+              <p class="timeline-meta">8th Semester</p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <span class="timeline-badge timeline-badge-muted">Higher Secondary</span>
+              <h3 class="timeline-title">Intermediate</h3>
+              <p class="timeline-school">JH Deswar Higher Secondary School, Balasore, Odisha</p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <span class="timeline-badge timeline-badge-muted">Secondary</span>
+              <h3 class="timeline-title">Matriculation</h3>
+              <p class="timeline-school">SSVM, Udala, Mayurbhanj, Odisha</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7. CERTIFICATIONS SECTION
+         ===================================================================== -->
+    <section id="certifications" class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Learning Milestones</span>
+          <h2 class="section-title">Certifications &amp; Training</h2>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <div class="cert-content">
+              <span class="cert-tag">Academic Training</span>
+              <h3 class="cert-title">Python and MySQL Academic Training</h3>
+              <p class="cert-description">
+                Python and MySQL-related academic training focused on building foundational programming and relational database skills.
+              </p>
+            </div>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <div class="cert-content">
+              <span class="cert-tag">Industrial Training</span>
+              <h3 class="cert-title">Machine Learning Industrial Training</h3>
+              <p class="cert-issuer">Edu-versity</p>
+              <p class="cert-description">
+                Completed industrial training introducing core machine learning concepts and practical workflows.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         8. CONTACT SECTION
+         ===================================================================== -->
+    <section id="contact" class="section section-contact">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="container contact-container">
+        <div class="section-header section-header-light">
+          <span class="section-eyebrow eyebrow-light">Get In Touch</span>
+          <h2 class="section-title title-light">Let's Connect</h2>
+          <p class="section-subtitle subtitle-light">
+            I'm always interested in learning opportunities, internships, and entry-level career opportunities. Feel free to connect with me.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Email (Replace placeholder email address below) -->
+          <a href="mailto:your.email@example.com" class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">your.email@example.com</span>
+            </div>
+          </a>
+
+          <!-- LinkedIn (Replace placeholder URL below) -->
+          <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/your-profile</span>
+            </div>
+          </a>
+
+          <!-- GitHub (Replace placeholder URL below) -->
+          <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/your-username</span>
+            </div>
+          </a>
+
+          <!-- Location -->
+          <div class="contact-card contact-card-static">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Odisha, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       9. FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-text">
+        <p class="footer-credit">Designed &amp; Developed by Gayatri Dhal</p>
+        <p class="footer-copy">&copy; 2026 All Rights Reserved.</p>
+      </div>
+      <a href="#home" class="back-to-top" aria-label="Back to top">
+        Back to top
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="12" y1="19" x2="12" y2="5"></line>
+          <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+</body>
+</html>
